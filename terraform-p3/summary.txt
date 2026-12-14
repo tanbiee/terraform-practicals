@@ -1,0 +1,17 @@
+Objective: Understand how Terraform tracks infrastructure, inspect its state file, back up state and manage resource addresses.
+
+
+mkdir terraform-p3
+cd terraform-p3
+terraform init
+terraform plan
+terraform validate
+terraform apply
+terraform state list
+terraform state list local_file.practical_3
+terraform show
+terraform state pull
+copy terraform.tfstate terraform.tfstate.backup
+terraform state mv local_file.practical_3 local_file.practical_3_1
+terraform plan
+terraform state list
