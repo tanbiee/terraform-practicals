@@ -1,0 +1,53 @@
+terraform workspace .....
+Subcommands:
+    delete    Delete a workspace
+    list      List Workspaces
+    new       Create a new workspace
+    select    Select a workspace
+    show      Show the name of the current workspace
+
+
+cd terraform-p6
+terraform init
+terraform fmt
+terraform validate
+terraform workspace list
+terraform workspace new dev
+terraform workspace new test
+terraform workspace new prod
+terraform workspace select dev
+terraform workspace show
+terraform workspace select test
+terraform workspace show
+terraform workspace list
+terraform workspace select prod
+terraform workspace show 
+terraform workspace dev
+terraform workspace select dev
+terraform plan
+terraform apply
+terraform workspace select test
+terraform plan
+terraform apply
+terraform workspace select prod 
+terraform plan
+terraform apply
+terraform workspace list
+terraform state list
+terraform workspace show
+terraform destroy
+terraform workspace select dev
+terraform destroy
+terraform workspace select test
+terraform destroy
+terraform workspace show
+terraform workspace select default
+terraform workspace show
+terraform workspace slist
+terraform workspace list
+terraform workspace delete dev
+terraform workspace delete prod test
+terraform workspace delete prod 
+terraform workspace delete test 
+powershell -command "Get-History -Count 30"
+doskey /history > history.txt
